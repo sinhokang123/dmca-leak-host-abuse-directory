@@ -9,6 +9,8 @@ A public-policy reference directory for **adult (18+) creators, copyright holder
 - **Host & Registrar Abuse Lookup:** https://aboutusagency.com/tools/host-lookup
 - **Takedown Clock & Follow-Up Tracker:** https://aboutusagency.com/tools/takedown-clock
 - **Creator & Agency DMCA Overview:** https://aboutusagency.com/creator-protection
+- **Field Video Briefings (Search Delist vs. Origin & Routing Audit):** https://aboutusagency.com/briefings
+- **Agencies & Law Firm Technical Desk:** https://aboutusagency.com/partners
 
 ## Contents
 
