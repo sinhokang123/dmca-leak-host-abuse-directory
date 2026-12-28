@@ -11,6 +11,10 @@ A public-policy reference directory for **adult (18+) creators, copyright holder
 - **Creator & Agency DMCA Overview:** https://aboutusagency.com/creator-protection
 - **Field Video Briefings (Search Delist vs. Origin & Routing Audit):** https://aboutusagency.com/briefings
 - **Agencies & Law Firm Technical Desk:** https://aboutusagency.com/partners
+- **Public Host & Platform Guides (20 platforms):** https://aboutusagency.com/remove
+  - Newly added public-record guides: [Kemono](https://aboutusagency.com/remove/kemono) · [Gofile](https://aboutusagency.com/remove/gofile) · [Thothub](https://aboutusagency.com/remove/thothub) · [Nudostar](https://aboutusagency.com/remove/nudostar)
+- **Takedown Service Comparisons (7 providers):** https://aboutusagency.com/vs
+  - [Rulta](https://aboutusagency.com/vs/rulta) · [Ceartas](https://aboutusagency.com/vs/ceartas) · [BranditScan](https://aboutusagency.com/vs/branditscan) · [Bruqi](https://aboutusagency.com/vs/bruqi) · [DMCA.com](https://aboutusagency.com/vs/dmca-com) · [Takedown Piracy](https://aboutusagency.com/vs/takedown-piracy)
 
 ## Contents
 
